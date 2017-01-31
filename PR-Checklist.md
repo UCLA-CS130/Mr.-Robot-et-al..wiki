@@ -1,8 +1,16 @@
 Here are a list of things to check:
 
 * Am I the best reviewer for this PR?
+* Is CI passing?
+    - If not, have them make it pass first!
+* Is the feature-branch rebased/up-to-date with respect to `master`?
+    - If not, have them rebase it first!
 * Is this PR too large?
     - How can it be split up?
+* What were they trying to do?
+    - What was the motivation?
+    - What previous/current work is related to this change?
+    - Has any work been deferred to later?
 * Is there a simpler way to do this?
 * What other modules, etc. are affected by this proposed change?
     - Are there API-breaking changes?
