@@ -7,7 +7,7 @@ To update a feature branch to ready it for a PR:
 * Checkout the feature branch again: `git checkout <feature-branch>`
 * "Rebase against master", meaning that while you're on your feature branch, run `git rebase master`, so that your commits are re-applied on top of the latest from master
 * Your local feature-branch should now list your commits on top of the latest ones from GitHub's master branch.
-* Force-push to update the feature-branch on GitHub: `git push -f`
+* Force-push to update the feature-branch on GitHub: `git push -f` (if your upstream isn't set: `git push -f origin <feature-branch>`)
 
 If you find yourself resolving the same merge conflicts again and again...
 
