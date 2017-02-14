@@ -21,9 +21,16 @@ Here are a list of things to check:
     - Are there any places where comments should be added/edited?
 * Has the documentation been updated?
 * Is there any unnecessary hand-rolling when a standard construct/library could have been used instead?
+* If there is multithreading, have we: 
+    - Checked via profiling that concurrency or parallelism is necessary in the first place?
+    - Considered using standard library constructs from `<thread>`?
+    - Marked what code is thread-safe, thread-compatible, and thread-hostile?
+* If manually concurrency handling is necessary, have we: 
+    - Considered using `std::lock_guard` in combination with `<mutex>`?
 * Is there any unnecessary dynamic allocation?
     - If any dynamic allocation is absolutely necessary, does it use smart pointers like `unique_ptr`?
     - If any dynamic allocation cannot use smart pointers, is *every* `new` call paired with a `delete`?
 * Are there any potential errors that have not been handled?
+* Are there any opportunities to use `const` or other enforcement of invariants?
 * Is there any stylistic weirdness from looking at the "split" diff view?
 * Are there any stylistic issues?
