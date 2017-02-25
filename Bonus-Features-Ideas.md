@@ -10,12 +10,12 @@ path /reverse_proxy ReverseProxyHandler {
         remote_server {
             # Remote host can be a full URI or an IP address
             remote_host localhost
-            remort_port 4242
+            remote_port 4242
         }
 
         remote_server {
             remote_host localhost
-            remort_port 4242
+            remote_port 4242
         }
     }
 }
